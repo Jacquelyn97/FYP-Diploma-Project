@@ -16,6 +16,20 @@ It pairs short educational content about network security with small tools the u
 | **Knowledge, Help, Contact** | In-app pages with cyber security background and support information. |
 | **Update, Logout** | The Update page launches a separate `updater.exe` (not part of this repo); Logout ends the session. |
 
+## Screenshots
+
+| Sign in | Create account |
+| --- | --- |
+| ![Sign in](docs/screenshots/sign-in.png) | ![Create account](docs/screenshots/create-account.png) |
+
+| Knowledge page | Performance monitor |
+| --- | --- |
+| ![Knowledge page](docs/screenshots/knowledge.png) | ![Performance monitor](docs/screenshots/performance.png) |
+
+| Simple scan (MD5) | Advanced scan (VirusTotal) |
+| --- | --- |
+| ![MD5 scanner](docs/screenshots/md5-scanner.png) | ![VirusTotal in the app](docs/screenshots/virustotal.png) |
+
 ## Tech stack
 
 C# · .NET Framework 4.8 · Windows Forms · Krypton Toolkit (ComponentFactory) · MetroModernUI · MySQL (`MySql.Data`) · Microsoft Edge WebView2
@@ -31,6 +45,7 @@ docs/
   final-project-presentation.pdf   final presentation slides
   gantt-chart.xlsx                 project plan
   flow-charts/                     flow charts for sign up, sign in, scan, VPN, performance, update and logout
+  screenshots/                     app screenshots used in this README
 ```
 
 ## Getting started
